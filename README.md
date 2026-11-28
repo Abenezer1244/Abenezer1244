@@ -5,7 +5,7 @@ AI product manager & builder in Seattle. I take a messy problem, talk to the peo
 **Now:** building [BridgeLeads](https://bridgeleads.io), an AI SaaS that turns Washington county public records into seller leads for real estate investors (20 counties, 74,000+ enriched records, 25 sign-ups).
 
 ### Things I've shipped
-- **[BridgeLeads engine](https://github.com/Abenezer1244/bridgeleads-engine)**: county-agnostic scraper (5 portal templates + LLM fallback), 2,400+ commits, 680+ test files
+- **[BridgeLeads engine](https://github.com/Abenezer1244/bridgeleads-engine)**: template-based county scraper (8 recorder-platform templates), 2,400+ commits, 500+ test files
 - **[Lumitrade](https://github.com/Abenezer1244/Lumitrade)**: AI forex trading platform with Claude-driven, explainable trade decisions
 - **Abro**: team-formation app for small-business acquisitions, built in 12 days, 34 sign-ups
 - **[Vocal Practice Tracker](https://github.com/Abenezer1244/Vocalbot)**: Telegram habit bot, 14 weekly active users for 10+ months
