@@ -1,8 +1,8 @@
 # Hi, I'm Abenezer 👋
 
-AI product manager & builder in Seattle. I take a messy problem, talk to the people who have it, and ship the product that removes it, then eval it before it ships.
+AI product manager & builder in Seattle. I take a messy problem, talk to the people who have it, and ship the product that removes it, then measure it after launch.
 
-**Now:** building [BridgeLeads](https://bridgeleads.io), an AI SaaS that turns Washington county public records into seller leads for real estate investors (20 counties, 74,000+ enriched records, 25 sign-ups).
+**Now:** building [BridgeLeads](https://bridgeleads.io), a data SaaS that turns Washington county public records into seller leads for real estate investors (20 counties, 74,000+ enriched records, 25 sign-ups).
 
 ### Things I've shipped
 - **[BridgeLeads engine](https://github.com/Abenezer1244/bridgeleads-engine)**: template-based county scraper (8 recorder-platform templates), 2,400+ commits, 500+ test files
